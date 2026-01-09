@@ -1,0 +1,7 @@
+{
+  "name": "Sentient Advanced Emotion Analysis",
+  "description": "A high-performance emotion detection suite powered by Gemini. Analyze text for nuanced emotional states including joy, sadness, anger, fear, and more with multilingual support and real-time visualization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
